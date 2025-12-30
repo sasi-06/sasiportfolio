@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <div id="intro-overlay">
+        <div class="intro-content">
+            <h1>Sasisivaprakash M</h1>
+            <h3>Portfolio</h3>
+            <div class="loading-bar">
+                <div class="progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <div id="imageViewer" class="modal" onclick="closeModal()">
+        <span class="close-btn">&times;</span>
+        <img class="modal-content" id="fullImage">
+        <div id="caption"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-img-container">
+            <img src="sasiphoto.jpeg" alt="Profile Photo">
+        </div>
+        <div class="hero-content">
+            <h3>Hello, I'm</h3>
+            <h1>Sasisivaprakash M</h1>
+            <h3>And I'm a <span class="typing-text"></span></h3>
+            <p>I build interactive websites and creative digital experiences.</p>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/sasisivaprakash-m-0a467b34a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/sasi-06" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.instagram.com/classy_sasi?igsh=Znc4Z3E2cjl4MGJo" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <div style="display:flex; gap:20px; margin-top:20px;">
+                <a href="#projects" class="btn">View My Work</a>
+                <a href="resume2312098.pdf" download class="btn">Download CV</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="title-wrapper hidden">
+            <h2>About Me</h2>
+        </div>
+        <div class="about-content hidden">
+            <div class="about-text">
+                <h3>Web Developer</h3>
+                
+                <div style="margin: 25px 0; display:flex; align-items:center; gap:15px; border-left: 3px solid #00d9ff; padding-left: 15px;">
+                    <i class="fa-solid fa-graduation-cap" style="font-size: 2rem; color: #00d9ff;"></i>
+                    <div>
+                        <h4 style="color: #fff; margin: 0; font-size: 1.1rem;">National Engineering College</h4>
+                        <p style="margin: 0; color: #aaa; font-size: 0.9rem;">B.E. Computer Science & Engineering</p>
+                    </div>
+                </div>
+
+                <p>I am a B.E student with a strong interest in technology and learning new skills. I have a good knowledge of basic engineering concepts and enjoy solving real-life problems. I am always ready to take up new challenges and learn from them. I work well in a team, complete tasks on time, and always try to improve myself. I am looking for an opportunity where I can grow, gain experience, and contribute to the success of the company.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="title-wrapper hidden">
+            <h2>My Skills</h2>
+        </div>
+        <div class="skills-container hidden">
+            <div class="skill-card" style="--color:#00599C;">
+                <div class="icon-box"><i class="fa-solid fa-code"></i></div>
+                <h3>C++</h3>
+            </div>
+            <div class="skill-card" style="--color:#f89820;">
+                <div class="icon-box"><i class="fa-brands fa-java"></i></div>
+                <h3>Java</h3>
+            </div>
+            <div class="skill-card" style="--color:#e34c26;">
+                <div class="icon-box"><i class="fa-brands fa-html5"></i></div>
+                <h3>HTML</h3>
+            </div>
+            <div class="skill-card" style="--color:#264de4;">
+                <div class="icon-box"><i class="fa-brands fa-css3-alt"></i></div>
+                <h3>CSS</h3>
+            </div>
+            <div class="skill-card" style="--color:#f7df1e;">
+                <div class="icon-box"><i class="fa-brands fa-js"></i></div>
+                <h3>JavaScript</h3>
+            </div>
+            <div class="skill-card" style="--color:#00758f;">
+                <div class="icon-box"><i class="fa-solid fa-database"></i></div>
+                <h3>SQL</h3>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="title-wrapper hidden">
+            <h2>My Projects</h2>
+        </div>
+        <div class="project-container">
+            <div class="project-card hidden">
+                <div class="card-content">
+                    <h3>Bank Management System</h3>
+                    <p>Created a console-based program to view balance, deposit, withdraw money, and store data using file handling with basic validation</p>
+                    <a href="#">Read More</a>
+                </div>
+            </div>
+            <div class="project-card hidden">
+                <div class="card-content">
+                    <h3>Acting Driver Booking Platform</h3>
+                    <p>The user can choose the driver for their own vehicle and can chat with the driver. The admin can view and update the data of both driver and user</p>
+                    <a href="https://rentngo.onrender.com">Visit the Site</a>
+                </div>
+            </div>
+            <div class="project-card hidden">
+                <div class="card-content">
+                    <h3>Inventory Management System</h3>
+                    <p>Developed an application that allows users to add, view, and remove items from a cart with item tracking and basic data validation</p>
+                    <a href="#">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certificates" class="certificates">
+        <div class="title-wrapper hidden">
+            <h2>Certificates & Internships</h2>
+        </div>
+        <div class="certificate-container">
+            
+            <div class="certificate-card hidden">
+                <div class="cert-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                <div class="cert-content">
+                    <h3>Web Development Intern</h3>
+                    <h4>Prodigy InfoTech</h4>
+                    <p>1 Month Internship (Aug 2025)</p>
+                    <button class="cert-btn" onclick="openModal('prodigiy info tech.jpeg', 'Web Development Internship - Prodigy InfoTech')">View Certificate</button>
+                </div>
+            </div>
+
+            <div class="certificate-card hidden">
+                <div class="cert-icon"><i class="fa-solid fa-industry"></i></div>
+                <div class="cert-content">
+                    <h3>Industry 4.0 & IIoT</h3>
+                    <h4>NPTEL Online Certification</h4>
+                    <p>Score: 79% (Elite)</p>
+                    <button class="cert-btn" onclick="openModal('IOT4.0.jpeg', 'NPTEL - Industry 4.0 & IIoT')">View Certificate</button>
+                </div>
+            </div>
+
+            <div class="certificate-card hidden">
+                <div class="cert-icon"><i class="fa-solid fa-wifi"></i></div>
+                <div class="cert-content">
+                    <h3>Introduction to IoT</h3>
+                    <h4>NPTEL Online Certification</h4>
+                    <p>Score: 76% (Elite)</p>
+                    <button class="cert-btn" onclick="openModal('IOT.jpeg', 'NPTEL - Introduction to IoT')">View Certificate</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="title-wrapper hidden">
+            <h2>Contact Me</h2>
+        </div>
+        <form class="contact-form hidden">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="8" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Created by Sasisivaprakash | &copy; 2025 All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
